@@ -1,0 +1,252 @@
+﻿[
+    {
+        "category":  "interior",
+        "source":  "010 (1).png",
+        "file":  "/works/interior/interior-01.png"
+    },
+    {
+        "category":  "interior",
+        "source":  "010 (2).png",
+        "file":  "/works/interior/interior-02.png"
+    },
+    {
+        "category":  "interior",
+        "source":  "010 (3).png",
+        "file":  "/works/interior/interior-03.png"
+    },
+    {
+        "category":  "interior",
+        "source":  "010 (4).png",
+        "file":  "/works/interior/interior-04.png"
+    },
+    {
+        "category":  "interior",
+        "source":  "010 (5).png",
+        "file":  "/works/interior/interior-05.png"
+    },
+    {
+        "category":  "interior",
+        "source":  "010 (6).png",
+        "file":  "/works/interior/interior-06.png"
+    },
+    {
+        "category":  "interior",
+        "source":  "010 (7).png",
+        "file":  "/works/interior/interior-07.png"
+    },
+    {
+        "category":  "interior",
+        "source":  "010 (8).png",
+        "file":  "/works/interior/interior-08.png"
+    },
+    {
+        "category":  "interior",
+        "source":  "010 (9).png",
+        "file":  "/works/interior/interior-09.png"
+    },
+    {
+        "category":  "interior",
+        "source":  "010 (10).png",
+        "file":  "/works/interior/interior-10.png"
+    },
+    {
+        "category":  "outdoor",
+        "source":  "789 (1).png",
+        "file":  "/works/outdoor/outdoor-01.png"
+    },
+    {
+        "category":  "outdoor",
+        "source":  "789 (2).png",
+        "file":  "/works/outdoor/outdoor-02.png"
+    },
+    {
+        "category":  "outdoor",
+        "source":  "789 (3).png",
+        "file":  "/works/outdoor/outdoor-03.png"
+    },
+    {
+        "category":  "outdoor",
+        "source":  "789 (4).png",
+        "file":  "/works/outdoor/outdoor-04.png"
+    },
+    {
+        "category":  "outdoor",
+        "source":  "789 (5).png",
+        "file":  "/works/outdoor/outdoor-05.png"
+    },
+    {
+        "category":  "architecture",
+        "source":  "69 (1).png",
+        "file":  "/works/architecture/architecture-01.png"
+    },
+    {
+        "category":  "architecture",
+        "source":  "69 (2).png",
+        "file":  "/works/architecture/architecture-02.png"
+    },
+    {
+        "category":  "architecture",
+        "source":  "69 (3).png",
+        "file":  "/works/architecture/architecture-03.png"
+    },
+    {
+        "category":  "architecture",
+        "source":  "69 (4).png",
+        "file":  "/works/architecture/architecture-04.png"
+    },
+    {
+        "category":  "architecture",
+        "source":  "69 (5).png",
+        "file":  "/works/architecture/architecture-05.png"
+    },
+    {
+        "category":  "product",
+        "source":  "032 (1).png",
+        "file":  "/works/product/product-01.png"
+    },
+    {
+        "category":  "product",
+        "source":  "032 (2).png",
+        "file":  "/works/product/product-02.png"
+    },
+    {
+        "category":  "product",
+        "source":  "032 (3).png",
+        "file":  "/works/product/product-03.png"
+    },
+    {
+        "category":  "product",
+        "source":  "032 (4).png",
+        "file":  "/works/product/product-04.png"
+    },
+    {
+        "category":  "product",
+        "source":  "032 (5).png",
+        "file":  "/works/product/product-05.png"
+    },
+    {
+        "category":  "product",
+        "source":  "032 (6).png",
+        "file":  "/works/product/product-06.png"
+    },
+    {
+        "category":  "product",
+        "source":  "032 (7).png",
+        "file":  "/works/product/product-07.png"
+    },
+    {
+        "category":  "product",
+        "source":  "032 (8).png",
+        "file":  "/works/product/product-08.png"
+    },
+    {
+        "category":  "product",
+        "source":  "032 (9).png",
+        "file":  "/works/product/product-09.png"
+    },
+    {
+        "category":  "product",
+        "source":  "032 (10).png",
+        "file":  "/works/product/product-10.png"
+    },
+    {
+        "category":  "machinery",
+        "source":  "888 (1).png",
+        "file":  "/works/machinery/machinery-01.png"
+    },
+    {
+        "category":  "machinery",
+        "source":  "888 (2).png",
+        "file":  "/works/machinery/machinery-02.png"
+    },
+    {
+        "category":  "machinery",
+        "source":  "888 (3).png",
+        "file":  "/works/machinery/machinery-03.png"
+    },
+    {
+        "category":  "machinery",
+        "source":  "888 (4).png",
+        "file":  "/works/machinery/machinery-04.png"
+    },
+    {
+        "category":  "machinery",
+        "source":  "888 (5).png",
+        "file":  "/works/machinery/machinery-05.png"
+    },
+    {
+        "category":  "machinery",
+        "source":  "888 (6).png",
+        "file":  "/works/machinery/machinery-06.png"
+    },
+    {
+        "category":  "machinery",
+        "source":  "888 (7).png",
+        "file":  "/works/machinery/machinery-07.png"
+    },
+    {
+        "category":  "machinery",
+        "source":  "888 (8).png",
+        "file":  "/works/machinery/machinery-08.png"
+    },
+    {
+        "category":  "machinery",
+        "source":  "888 (9).png",
+        "file":  "/works/machinery/machinery-09.png"
+    },
+    {
+        "category":  "machinery",
+        "source":  "888 (10).png",
+        "file":  "/works/machinery/machinery-10.png"
+    },
+    {
+        "category":  "portrait",
+        "source":  "photo_2025-10-21_15-12-18.jpg",
+        "file":  "/works/portrait/portrait-01.jpg"
+    },
+    {
+        "category":  "portrait",
+        "source":  "photo_2025-10-21_15-12-21.jpg",
+        "file":  "/works/portrait/portrait-02.jpg"
+    },
+    {
+        "category":  "portrait",
+        "source":  "photo_2025-10-21_15-12-23.jpg",
+        "file":  "/works/portrait/portrait-03.jpg"
+    },
+    {
+        "category":  "portrait",
+        "source":  "photo_2025-10-21_15-12-25.jpg",
+        "file":  "/works/portrait/portrait-04.jpg"
+    },
+    {
+        "category":  "portrait",
+        "source":  "photo_2025-10-21_15-12-28.jpg",
+        "file":  "/works/portrait/portrait-05.jpg"
+    },
+    {
+        "category":  "portrait",
+        "source":  "photo_2025-10-21_15-12-30 1.jpg",
+        "file":  "/works/portrait/portrait-06.jpg"
+    },
+    {
+        "category":  "portrait",
+        "source":  "photo_2025-10-21_15-12-30.jpg",
+        "file":  "/works/portrait/portrait-07.jpg"
+    },
+    {
+        "category":  "portrait",
+        "source":  "photo_2025-10-21_15-12-32.jpg",
+        "file":  "/works/portrait/portrait-08.jpg"
+    },
+    {
+        "category":  "portrait",
+        "source":  "photo_2025-10-21_15-12-34.jpg",
+        "file":  "/works/portrait/portrait-09.jpg"
+    },
+    {
+        "category":  "portrait",
+        "source":  "photo_2025-10-21_15-12-43.jpg",
+        "file":  "/works/portrait/portrait-10.jpg"
+    }
+]

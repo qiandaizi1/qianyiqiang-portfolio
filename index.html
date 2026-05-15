@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="钱义强个人作品集，展示室内、室外、建筑、产品、机械与个人写真作品。" />
+    <title>钱义强个人作品集</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="回到首页">
+        <img id="brandLogo" src="/assets/logo.png" alt="" />
+        <span>
+          <strong>钱义强</strong>
+          <small>Portfolio</small>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#works">作品</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <img class="hero-logo" id="heroLogo" src="/assets/logo.png" alt="" />
+          <p class="kicker" id="profileTitle"></p>
+          <h1 id="profileName"></h1>
+          <p class="intro">
+            空间表现 / 产品视觉 / 机械设计 / 个人影像
+          </p>
+
+          <div class="contact-row" id="contact">
+            <a id="emailLink" href="mailto:qianyiqiang1314@gmail.com"></a>
+            <a id="phoneLink" href="tel:13356621421"></a>
+          </div>
+        </div>
+
+        <div class="hero-photo">
+          <img id="heroImage" src="/works/portrait/portrait-05.jpg" alt="" />
+        </div>
+
+        <div class="hero-stats" aria-label="作品数量">
+          <div>
+            <span id="categoryCount">6</span>
+            <small>分类</small>
+          </div>
+          <div>
+            <span id="totalCount">50</span>
+            <small>作品</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="works-section" id="works">
+        <div class="section-title">
+          <p class="kicker">Selected Works</p>
+          <h2>作品展示</h2>
+          <span id="countText"></span>
+        </div>
+
+        <div class="category-tabs" id="categoryTabs" aria-label="作品分类"></div>
+        <div class="works-grid" id="worksGrid" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <dialog class="lightbox" id="lightbox" aria-label="作品预览">
+      <button class="lightbox-close" id="closeLightbox" type="button" aria-label="关闭">×</button>
+      <button class="lightbox-nav prev" id="prevLightbox" type="button" aria-label="上一张">‹</button>
+      <figure>
+        <img id="lightboxImage" alt="" />
+        <figcaption>
+          <strong id="lightboxTitle"></strong>
+          <span id="lightboxMeta"></span>
+        </figcaption>
+      </figure>
+      <button class="lightbox-nav next" id="nextLightbox" type="button" aria-label="下一张">›</button>
+    </dialog>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
